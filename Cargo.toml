@@ -13,3 +13,7 @@ serde = { version = "1", features = ["derive"] }
 [[bin]]
 name = "fall-smoke"
 path = "src/main.rs"
+
+[[bench]]
+name = "hot_paths"
+harness = false
