@@ -17,11 +17,17 @@ All characters depicted are adults.
 
 <p align="center"><a href="https://github.com/NTRanch/where-she-asks-to-fall">GitHub</a> · <a href="https://ntranch.itch.io">itch.io studio page</a></p>
 
-## Built with
+<div align="center">
+
+<details>
+<summary><strong>Built with</strong></summary>
 
 ![Rust](https://img.shields.io/badge/Rust-2024_edition-000000?logo=rust&logoColor=white) ![Neovim](https://img.shields.io/badge/Neovim-nightly-57A143?logo=neovim&logoColor=white)
 
-## What you do
+</details>
+
+<details>
+<summary><strong>What you do</strong></summary>
 
 Six keepers run the protocol, one layer at a time: Lux and the camera that induces you, Yui and the rope that deepens you, Piper and the ledger that anchors your yes, Sloane and the machine that pairs sensation to suggestion, Alma and the ritual that moves the training into your day, and Prima, whose Spiral closes the hundred days. Each layer keeps two of the Surrender Curriculum's ten lessons; each lesson anchors a ten-day block.
 
@@ -29,7 +35,10 @@ A day has four beats: the anchor check (a cue an earlier lesson installed, answe
 
 The pacing is the training: one new protocol day unlocks per real calendar day. Practice days and finished content replay freely, but the counter only moves when the calendar does.
 
-## Features
+</details>
+
+<details>
+<summary><strong>Features</strong></summary>
 
 - 100 days in 10 blocks of 10, calendar-paced — one new day per real day, replays always open
 - Six layers, six keepers, six methods: being watched, fractionation, protocol, stimulus pairing, ritual service, total immersion
@@ -38,18 +47,31 @@ The pacing is the training: one new protocol day unlocks per real calendar day. 
 - One save vocabulary carries the whole protocol: the day counter, a 10-bit mask of installed cues, six meters (Depth, Craving, Yes, Pairing, Ritual, Spiral), and the pacing date — the same inputs replay to the same state on Linux and Android
 - Consent furniture is mechanics, not a menu: the Permission act creates the day counter, the SURFACE control is on screen at all times, and aftercare ends every session
 
-## Media
+</details>
+
+<details>
+<summary><strong>Media</strong></summary>
 
 No screenshots yet — the key visual pass is an open gate, and this section gains its media when the shell build does.
 
-## Status
+</details>
+
+<details>
+<summary><strong>Status</strong></summary>
 
 **In development — systems crate gated, no playable build yet.** The game's systems core, the `torogao-fall` crate in this repo, is built and gated: the full 100-day table, the four-beat day loop, the six layers' meters and exit conditions, calendar pacing, mantra checks, and the versioned save vocabulary as pure state transitions over one RON data file. 28 tests, 0 failures; the canonical fixture's state hash is `c61148c2fb666721`, identical across runs. The playable shell — the Torogao engine binding for native Linux and Android — is the next rung. Design and build records live in [`docs/`](docs/). The itch page waits on the itch project-limit raise; this GitHub repo is the game's home meanwhile. Free on release.
 
-## Credits
+</details>
+
+<details>
+<summary><strong>Credits</strong></summary>
 
 A Nice Thoughts Ranch game.
 
 Made with Rust, for the Torogao engine.
 
 An estate-original, clean-room design: the premise was studied from a public page only — no outside assets, text, or code are used. Session audio is the Surrender Curriculum series; its suggestion layer is disclosed on this page and in the game's credits screen.
+
+</details>
+
+</div>
