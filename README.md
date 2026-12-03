@@ -75,3 +75,7 @@ An estate-original, clean-room design: the premise was studied from a public pag
 </details>
 
 </div>
+
+## Version
+
+0.2.0 — procedure alignment: this crate adopts the amended `local-remake-a-game` procedure (the Phase 2 amendments of 2026-12-02). Version stamp only; no dynamics or behaviour changes.
